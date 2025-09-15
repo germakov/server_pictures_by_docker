@@ -50,7 +50,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
-
+/git
 # Translations
 *.mo
 *.pot
@@ -139,6 +139,7 @@ celerybeat.pid
 .envrc
 .venv
 env/
+env3.12/
 venv/
 ENV/
 env.bak/
