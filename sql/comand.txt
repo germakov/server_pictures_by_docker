@@ -1,6 +1,0 @@
-# standart comand
-docker run --name mysql-sakila -e MYSQL_ROOT_PASSWORD=YOUR_PASSWORD -d -p 3306:3306 restdev/mysql-sakila
-# Artyem comand
-docker run --name mysql-sakila -e MYSQL_ROOT_PASSWORD=my_password -d -p 3306:3306 mysql/mysql-server:5.7
-
-cat /Users/a.getashvili/javarush/3561784/javarush-project/module2/lesson21/sakila-data.sql | docker exec -i mysql-sakila mysql -u root -pmy_password
